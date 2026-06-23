@@ -1,6 +1,6 @@
 # raycasting
 
-Raycasting engine in C++ with SFML — a Wolfenstein 3D style 3D renderer.
+Raycasting engine in C++ with SFML
 
 ## Features
 
