@@ -1,0 +1,3 @@
+/home/enkidzuki/repos/raycast/build/CMakeFiles/Raycaster.dir
+/home/enkidzuki/repos/raycast/build/CMakeFiles/edit_cache.dir
+/home/enkidzuki/repos/raycast/build/CMakeFiles/rebuild_cache.dir

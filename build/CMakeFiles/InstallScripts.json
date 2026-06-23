@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/enkidzuki/repos/raycast/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
